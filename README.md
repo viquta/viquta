@@ -14,15 +14,14 @@ focus:
 
 stack:
   languages:
-    - Python
-    - Java
-    - SQL
-    - JavaScript
-    - Bash
-    - PowerShell
-    - VBA
-    - Go
-    - Rust
+    - Python (professionally)
+    - Java (basics)
+    - SQL (pretty good)
+    - JavaScript (pretty good)
+    - Bash (pretty good)
+    - PowerShell (pretty good)
+    - VBA (pretty good)
+    - Rust (basics)
   tools:
     - Claude Code
     - VS Code
