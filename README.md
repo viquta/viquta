@@ -22,6 +22,8 @@ stack:
     - PowerShell (pretty good)
     - VBA (pretty good)
     - Rust (basics)
+    - Go (basics)
+
   tools:
     - Claude Code
     - VS Code
