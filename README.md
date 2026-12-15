@@ -5,7 +5,7 @@ education: B.S. Computer Science (34/36 courses completed)
 
 focus:
   current: Bachelor's Thesis
-  exploring: Artificial Intelligence --> Agents, Compression techniques, MCP, GAN etc.
+  exploring: Artificial Intelligence --> Agents in Education
   interests:
     - DevOps
     - backend systems
